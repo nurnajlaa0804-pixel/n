@@ -1,12 +1,13 @@
-# DFK20013 - Web Design Technology (MK03)
+Soalan 1: Perbezaan antara Margin dan Padding dalam konsep Model Kotak CSS (CSS Box Model)
 
-## Jawapan Bahagian 3: Latihan Formatif
+Padding ialah ruang dalaman yang berada di antara kandungan (content) seperti teks atau gambar dengan garisan sempadan (border). Ia berfungsi memberi ruang kelegaan di bahagian dalam kotak elemen tersebut.
 
-### Soalan 1: Perbezaan antara Margin dan Padding (CSS Box Model)
-* **Padding** ialah ruang dalaman di antara kandungan (content) dengan garisan sempadan (border).
-* **Margin** ialah ruang luaran di luar garisan sempadan (border) yang menjarakkan satu elemen dengan elemen lain.
+Margin ialah ruang luaran yang berada di luar garisan sempadan (border). Ia berfungsi untuk menjarakkan satu elemen HTML dengan elemen HTML yang lain di sekelilingnya
 
-### Soalan 2: Turutan keutamaan spesifisiti selektor (tertinggi ke terendah)
-1. `#header` (ID Selector — paling tinggi)
-2. `.title` (Class Selector — sederhana)
-3. `h1` (Element Selector — paling rendah)
+Soalan 2: Turutan keutamaan spesifisiti selektor (paling tinggi ke paling rendah)
+
+#header (ID Selector — keutamaan paling tinggi kerana merujuk kepada satu elemen unik sahaja)
+
+.title (Class Selector — keutamaan sederhana, boleh digunakan pada banyak elemen)
+
+h1 (Element Selector — keutamaan paling rendah kerana memilih berdasarkan nama tag umum
