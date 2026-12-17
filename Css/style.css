@@ -1,4 +1,3 @@
-
 /* GENERAL SETTINGS */
 * {
     margin: 0;
@@ -85,6 +84,15 @@ section p {
     margin-bottom: 10px;
 }
 
+/* HIGHLIGHT CLASS */
+.highlight {
+    background-color: #fde2ec;
+    color: #a83260;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
 /* LIST */
 section ul {
     padding-left: 25px;
@@ -92,6 +100,33 @@ section ul {
 
 section li {
     margin-bottom: 8px;
+}
+
+/* LAB TABLE */
+.lab-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.lab-table th,
+.lab-table td {
+    border: 1px solid #f5c4d6;
+    padding: 12px;
+    text-align: left;
+}
+
+.lab-table th {
+    background-color: #d96b96;
+    color: white;
+}
+
+.lab-table tr:nth-child(even) {
+    background-color: #fff0f5;
+}
+
+.lab-table tr:hover {
+    background-color: #fde2ec;
 }
 
 /* FOOTER */
@@ -106,7 +141,6 @@ footer {
 
 /* RESPONSIVE DESIGN */
 @media screen and (max-width: 600px) {
-
     body {
         padding: 10px;
     }
